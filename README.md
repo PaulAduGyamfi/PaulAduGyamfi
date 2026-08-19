@@ -20,6 +20,7 @@ Building scalable web applications and automating deployment pipelines with Dock
 
 ## Contact Me
 
+Portfolio - www.pauladugyamfi.com    
 LinkedIn - [Paul Adu-Gyamfi](https://www.linkedin.com/in/paul-adu-gyamfi/)    
 Email - [pjadu7@gmail.com](mailto:pjadu7@gmail.com)
 
