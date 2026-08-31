@@ -1,6 +1,6 @@
 # Paul Adu-Gyamfi - @PaulAduGyamfi
-Full Stack Software Engineer with DevOps & Cloud focus
-Building scalable web applications and automating deployment pipelines with Docker, Kubernetes, and CI/CD. Experienced across the stack — from React/Node interfaces to containerized infrastructure on AWS.
+Production full-stack engineer (4+ years of experience) who designs deterministic-first AI workflows, measures
+them with eval suites, and deploys them with human fallbacks
 
 ## Professional experience:
 
