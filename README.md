@@ -1,6 +1,5 @@
 # Paul Adu-Gyamfi - @PaulAduGyamfi
-Production full-stack engineer (4+ years of experience) who designs deterministic-first AI workflows, measures
-them with eval suites, and deploys them with human fallbacks
+Forward-deployed AI engineer. I build and ship agentic systems for regulated finance: claims, audit trails, evals.
 
 ## Professional experience:
 
