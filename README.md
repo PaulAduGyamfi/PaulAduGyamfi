@@ -1,12 +1,15 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Paul Adu-Gyamfi — Applied AI and Systems Engineering" />
+# Paul Adu-Gyamfi
+
+**Building and shipping LLM systems end to end — RAG, agents, and enterprise integrations.**<br />
+<sub>Regulated finance · claims · audit trails · evals</sub>
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-pauladugyamfi.com-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://www.pauladugyamfi.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Paul%20Adu--Gyamfi-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paul-adu-gyamfi/)
-[![Email](https://img.shields.io/badge/Email-pjadu7%40gmail.com-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:pjadu7@gmail.com)
+[![Portfolio](https://img.shields.io/badge/pauladugyamfi.com-18181b?style=flat-square&logo=vercel&logoColor=white)](https://www.pauladugyamfi.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paul-adu-gyamfi/)
+[![Email](https://img.shields.io/badge/pjadu7%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white)](mailto:pjadu7@gmail.com)
 
 </div>
 
@@ -81,19 +84,7 @@ metric {before → after} with key technique · key guardrail · eval gate in CI
 
 ---
 
-## How I Build AI Systems
-
-```mermaid
-flowchart LR
-    A["1. Deterministic Spine<br/>Validation · Auth · State"] --> B["2. Bounded LLM Call<br/>Typed Schema · Retries"]
-    B --> C["3. CI Eval Gate<br/>Golden Sets · Variance"]
-    C --> D["4. Human-in-the-Loop<br/>Drafts · Undo · Audit Trail"]
-
-    style A fill:#0f172a,stroke:#38bdf8,color:#f8fafc
-    style B fill:#0f172a,stroke:#818cf8,color:#f8fafc
-    style C fill:#0f172a,stroke:#a78bfa,color:#f8fafc
-    style D fill:#0f172a,stroke:#34d399,color:#f8fafc
-```
+## How I work
 
 > **Evals before features** · **core logic written by hand** · **decisions recorded as ADRs** · **everything deployed**
 
