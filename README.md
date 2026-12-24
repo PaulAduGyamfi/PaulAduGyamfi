@@ -14,9 +14,9 @@
 
 ## About me
 
-I spent four years at Mastercard building full-stack software with React, C#/.NET and SQL, and
-supporting it in production as the primary on-call engineer. Now I build LLM applications in Python
-and TypeScript: agents, evals, and the services and monitoring around them.
+I have four years of experience at Mastercard with React, C#/.NET and SQL, from building full-stack
+software to supporting it in production as the primary on-call engineer. I also build LLM applications
+in Python and TypeScript: agents, evals, and the services and monitoring around them.
 
 I like working close to the people who use what I build. I let AI handle the messy language, and
 keep the decisions that matter in code you can test.
