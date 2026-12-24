@@ -33,11 +33,6 @@ A job search workspace that finds openings, tailors resumes and tracks applicati
 control what gets sent, and AI evals are replayed in CI.
 <br>`TypeScript` `Next.js` `PostgreSQL` `Temporal` `Playwright`
 
-### [OWEM](https://github.com/PaulAduGyamfi/OWEM) · in development · [website](https://www.owem.app/)
-A mobile app that splits a group bill from a photo of the receipt. Claude reads the receipt, a person
-confirms it, and tested code does all the math.
-<br>`React Native` `FastAPI` `PostgreSQL` `Claude Vision`
-
 ### [llmkit](https://github.com/PaulAduGyamfi/llmkit) + [fde-template](https://github.com/PaulAduGyamfi/fde-template) · my AI starter stack
 llmkit is a Python library for OpenAI-compatible APIs and Anthropic, with streaming, tool-calling
 agents, retries and cost tracking. fde-template turns it into a service with API key auth, tests,
@@ -69,5 +64,5 @@ a hackathon. It reads your bank statement, looks up every merchant and roasts yo
 | **AI** | LLM applications, AI agents, tool calling, structured outputs, prompt engineering, evals, human-in-the-loop, Claude, OpenAI |
 | **Languages** | Python, TypeScript, JavaScript, C#, SQL, Java |
 | **Backend** | FastAPI, .NET, Node.js, REST APIs, streaming (SSE), PostgreSQL, SQL Server, Temporal |
-| **Frontend** | React, Next.js, React Native, Redux |
+| **Frontend** | React, Next.js, Redux |
 | **Production** | Docker, GitHub Actions, Jenkins, OpenTelemetry, Grafana, Splunk, Playwright |
