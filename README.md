@@ -33,7 +33,7 @@ A job search workspace that finds openings, tailors resumes and tracks applicati
 control what gets sent, and AI evals are replayed in CI.
 <br>`TypeScript` `Next.js` `PostgreSQL` `Temporal` `Playwright`
 
-### [OWEM](https://github.com/PaulAduGyamfi/OWEM) · [waitlist open](https://www.owem.app/)
+### [OWEM](https://github.com/PaulAduGyamfi/OWEM) · in development · [website](https://www.owem.app/)
 A mobile app that splits a group bill from a photo of the receipt. Claude reads the receipt, a person
 confirms it, and tested code does all the math.
 <br>`React Native` `FastAPI` `PostgreSQL` `Claude Vision`
