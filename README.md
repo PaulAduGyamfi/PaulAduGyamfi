@@ -49,7 +49,7 @@ a hackathon. It reads your bank statement, looks up every merchant and roasts yo
 
 ## Experience
 
-**Mastercard** · Software Engineer I–II · Feb 2022 – Feb 2026
+**Mastercard** · Software Engineer I–II
 - Led development of a full-stack platform for scheduling recurring reports
 - Fixed a critical production slowdown, improving performance by about 99%
 - Built a migration tool that cut SQL Server-to-Impala migration effort by about 75%
