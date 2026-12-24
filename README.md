@@ -2,119 +2,72 @@
 
 # Paul Adu-Gyamfi
 
-**Building and shipping LLM systems end to end — RAG, agents, and enterprise integrations.**<br />
-<sub>Regulated finance · claims · audit trails · evals</sub>
+**Software engineer building AI products and agents that people can rely on**
 
-<br />
+4 years at Mastercard · New York · Open to **Forward Deployed AI Engineer** roles
 
 [![Portfolio](https://img.shields.io/badge/pauladugyamfi.com-18181b?style=flat-square&logo=vercel&logoColor=white)](https://www.pauladugyamfi.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paul-adu-gyamfi/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square)](https://www.linkedin.com/in/paul-adu-gyamfi/)
 [![Email](https://img.shields.io/badge/pjadu7%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white)](mailto:pjadu7@gmail.com)
 
 </div>
 
-<!-- ## Start here
-**[Project Name](https://github.com/PaulAduGyamfi/repo)**: one-line description.
-metric {before → after} with key technique · key guardrail · eval gate in CI · [live demo](url) · [2-min video](url)
--->
+## About me
 
----
+I spent four years at Mastercard building full-stack software with React, C#/.NET and SQL, and
+supporting it in production as the primary on-call engineer. Now I build LLM applications in Python
+and TypeScript: agents, evals, and the services and monitoring around them.
 
-## Featured Projects
+I like working close to the people who use what I build. I let AI handle the messy language, and
+keep the decisions that matter in code you can test.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PaulAduGyamfi/northstar">northstar</a></h3>
-      <p>
-        <a href="https://github.com/PaulAduGyamfi/northstar/actions/workflows/checks.yml"><img src="https://github.com/PaulAduGyamfi/northstar/actions/workflows/checks.yml/badge.svg" alt="northstar CI" /></a>
-        <img src="https://img.shields.io/badge/ADRs-101-6366f1?style=flat-square" alt="101 ADRs" />
-        <img src="https://img.shields.io/badge/Architecture-Local--First-0ea5e9?style=flat-square" alt="Local-First" />
-      </p>
-      <p>Local-first AI job-search workspace unifying ATS board polling, Gmail alert intake, citation-checked resume tailoring, and guarded form submission.</p>
-      <ul>
-        <li><strong>Durable &amp; safe:</strong> Temporal workflows, append-only PostgreSQL event log, approval gates with 2-min undo</li>
-        <li><strong>Verified AI:</strong> hash-locked prompts, CI replay evals, Playwright checking proxy &amp; Chrome extension</li>
-      </ul>
-      <p><code>TypeScript</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Temporal</code> <code>Playwright</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PaulAduGyamfi/scripture-challenge">scripture-challenge</a></h3>
-      <p>
-        <a href="https://github.com/PaulAduGyamfi/scripture-challenge/actions/workflows/test.yml"><img src="https://github.com/PaulAduGyamfi/scripture-challenge/actions/workflows/test.yml/badge.svg" alt="scripture-challenge CI" /></a>
-        <img src="https://img.shields.io/badge/Status-In%20Production-10b981?style=flat-square" alt="In Production" />
-      </p>
-      <p>Daily interactive Bible-verse game running in a real church WhatsApp group since Oct 2026—deterministic scoring with Claude for hints and messy-guess parsing.</p>
-      <ul>
-        <li><strong>Live usage:</strong> 44 active members, ~40 messages/day (peak 112), 7 automated daily posts</li>
-        <li><strong>Operable:</strong> Google Sheets CMS, offline-mocked test suite, CI auto-deploys &amp; 30-day state backups</li>
-      </ul>
-      <p><code>TypeScript</code> <code>Node.js</code> <code>Claude</code> <code>WhatsApp</code> <code>GitHub Actions</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PaulAduGyamfi/fde-portfolio">fde-portfolio</a> <small>(CaseFlow)</small></h3>
-      <p>
-        <a href="https://github.com/PaulAduGyamfi/fde-portfolio/actions/workflows/ci.yml"><img src="https://github.com/PaulAduGyamfi/fde-portfolio/actions/workflows/ci.yml/badge.svg" alt="fde-portfolio CI" /></a>
-        <img src="https://img.shields.io/badge/Eval%20Gate-CI%20Enforced-8b5cf6?style=flat-square" alt="CI Eval Gate" />
-      </p>
-      <p>AI-assisted support triage built on a deterministic FastAPI + Pydantic spine—models fill narrow extraction/drafting gaps and never auto-send.</p>
-      <ul>
-        <li><strong>Measured:</strong> 20-case golden eval wired as a CI merge gate (100% account ID · 80% intent · 75% urgency/review)</li>
-        <li><strong>Hardened:</strong> classified retries with full jitter, read-before-draft investigator &amp; request-ID tracing</li>
-      </ul>
-      <p><code>Python</code> <code>FastAPI</code> <code>Pydantic</code> <code>Pytest</code> <code>Docker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PaulAduGyamfi/fde-kit">fde-kit</a></h3>
-      <p>
-        <a href="https://github.com/PaulAduGyamfi/fde-kit/actions/workflows/ci.yml"><img src="https://github.com/PaulAduGyamfi/fde-kit/actions/workflows/ci.yml/badge.svg" alt="fde-kit CI" /></a>
-        <img src="https://img.shields.io/badge/Package-Shared%20Library-38bdf8?style=flat-square" alt="Shared Library" />
-      </p>
-      <p>Thin async Python LLM adapter over Anthropic and OpenAI shared across projects via pinned Git tags—no framework lock-in.</p>
-      <ul>
-        <li><strong>Production primitives:</strong> retries, per-call USD cost tracking, and JSONL call telemetry</li>
-        <li><strong>Empirical rigor:</strong> ADRs + lab benchmarks on prompt design, variance, streaming TTFT &amp; structured-output repair</li>
-      </ul>
-      <p><code>Python 3.13</code> <code>Anthropic</code> <code>OpenAI</code> <code>httpx</code> <code>uv</code></p>
-    </td>
-  </tr>
-</table>
+## Projects
 
----
+### [Scripture Challenge](https://github.com/PaulAduGyamfi/scripture-challenge) · live with real users
+A daily Bible game running in a church WhatsApp group since October 2026. An early count showed 44
+people had posted, with about 40 messages a day. Claude reads messy guesses, but only code can award points.
+<br>`TypeScript` `Node.js` `Claude` `SQLite` `GitHub Actions`
 
-## How I work
+### [Northstar](https://github.com/PaulAduGyamfi/northstar) · in active development
+A job search workspace that finds openings, tailors resumes and tracks applications. Approval rules
+control what gets sent, and AI evals are replayed in CI.
+<br>`TypeScript` `Next.js` `PostgreSQL` `Temporal` `Playwright`
 
-> **Evals before features** · **core logic written by hand** · **decisions recorded as ADRs** · **everything deployed**
+### [OWEM](https://github.com/PaulAduGyamfi/OWEM) · [waitlist open](https://www.owem.app/)
+A mobile app that splits a group bill from a photo of the receipt. Claude reads the receipt, a person
+confirms it, and tested code does all the math.
+<br>`React Native` `FastAPI` `PostgreSQL` `Claude Vision`
 
-<details>
-<summary><strong>Deep dives — ADRs, evals &amp; engineering notes</strong></summary>
-<br />
+### [llmkit](https://github.com/PaulAduGyamfi/llmkit) + [fde-template](https://github.com/PaulAduGyamfi/fde-template) · my AI starter stack
+llmkit is a Python library for OpenAI-compatible APIs and Anthropic, with streaming, tool-calling
+agents, retries and cost tracking. fde-template turns it into a service with API key auth, tests,
+Docker, CI and a Grafana dashboard.
+<br>`Python` `FastAPI` `Pydantic` `OpenTelemetry` `Grafana` `Docker`
 
-- **[101 Architecture Decision Records (`northstar`)](https://github.com/PaulAduGyamfi/northstar/tree/main/docs/adr)** — durable workflows, safe headless sending, no background scraping, and unified evidence formats
-- **[LLM Lab Notes (`fde-kit`)](https://github.com/PaulAduGyamfi/fde-kit/blob/main/labs/LABS.md)** — controlled benchmarks on prompt A–D accuracy/cost, sampling variance, streaming TTFT, and why retry-on-validation can cause silent hallucination
-- **[ADR: Own a Thin LLM Adapter (`fde-kit`)](https://github.com/PaulAduGyamfi/fde-kit/blob/main/docs/adr/0001-own-thin-llm-adapter.md)** — why owning a thin async wrapper beats heavy orchestration frameworks
-- **[Engineering Proof Ledger (`fde-portfolio`)](https://github.com/PaulAduGyamfi/fde-portfolio/blob/main/PORTFOLIO.md)** — commit-backed log of hypotheses tested, regressions isolated, and CI eval gates
+### [CaseFlow](https://github.com/PaulAduGyamfi/fde-portfolio) · evals and agents
+Support ticket triage that pulls out the details and drafts replies, but never sends one by itself.
+Measured against 20 hand-written test cases.
+<br>`Python` `FastAPI` `Pydantic` `Evals`
 
-</details>
-
----
-
-## Core Stack
-
-| Area | Technologies |
-|---|---|
-| **AI & Evals** | ![Anthropic](https://img.shields.io/badge/Anthropic%20Claude-191919?style=flat-square&logo=anthropic&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![Evals](https://img.shields.io/badge/CI%20Eval%20Gates-6366f1?style=flat-square) ![RAG](https://img.shields.io/badge/RAG%20%26%20Agents-0ea5e9?style=flat-square) |
-| **Backend & Web** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Temporal](https://img.shields.io/badge/Temporal-141414?style=flat-square&logo=temporal&logoColor=white) |
-| **Infra & Testing** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white) |
-
----
+**Also:** [RHOast My Spend](https://github.com/PaulAduGyamfi/RHOast-my-spend), built solo in 25 hours at
+a hackathon. It reads your bank statement, looks up every merchant and roasts you out loud.
 
 ## Experience
 
-| Organization | Role |
+**Mastercard** · Software Engineer I–II · Feb 2022 – Feb 2026
+- Led development of a full-stack platform for scheduling recurring reports
+- Fixed a critical production slowdown, improving performance by about 99%
+- Built a migration tool that cut SQL Server-to-Impala migration effort by about 75%
+- Mentored new engineers and served as primary on-call
+
+**Earlier internships:** Mastercard · Inguo.io · Stony Brook University
+
+## Skills
+
+| | |
 |---|---|
-| **Mastercard** | Software Engineer II *(prev. Software Engineer Intern)* |
-| **Inguo.io, Inc.** | Software Engineer Intern |
-| **Stony Brook University** *(Dept. of Communication & Marketing)* | Software Engineer Intern |
+| **AI** | LLM applications, AI agents, tool calling, structured outputs, prompt engineering, evals, human-in-the-loop, Claude, OpenAI |
+| **Languages** | Python, TypeScript, JavaScript, C#, SQL, Java |
+| **Backend** | FastAPI, .NET, Node.js, REST APIs, streaming (SSE), PostgreSQL, SQL Server, Temporal |
+| **Frontend** | React, Next.js, React Native, Redux |
+| **Production** | Docker, GitHub Actions, Jenkins, OpenTelemetry, Grafana, Splunk, Playwright |
