@@ -24,8 +24,10 @@ keep the decisions that matter in code you can test.
 ## Projects
 
 ### [Scripture Challenge](https://github.com/PaulAduGyamfi/scripture-challenge) · live with real users
-A daily Bible game running in a church WhatsApp group since October 2026. An early count showed 44
-people had posted, with about 40 messages a day. Claude reads messy guesses, but only code can award points.
+A church leader ran a daily verse puzzle by hand in the church WhatsApp group until it stopped. I
+rebuilt it as a bot that posts the puzzles, reads the answers, gives hints and keeps score, and it has
+run since October 2026. An early count showed 44 people had posted, with about 40 messages a day.
+Claude reads messy guesses, but only code can award points.
 <br>`TypeScript` `Node.js` `Claude` `SQLite` `GitHub Actions`
 
 ### [Northstar](https://github.com/PaulAduGyamfi/northstar) · in active development
