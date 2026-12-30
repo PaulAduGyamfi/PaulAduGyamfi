@@ -15,7 +15,7 @@
 ## About me
 
 I have four years of experience at Mastercard with React, C#/.NET and SQL, from building full-stack
-software to supporting it in production as the primary on-call engineer. I also build LLM applications
+software to supporting it in production on an on-call rotation. I also build LLM applications
 in Python and TypeScript: agents, evals, and the services and monitoring around them.
 
 I like working close to the people who use what I build. I let AI handle the messy language, and
@@ -31,9 +31,10 @@ Claude reads messy guesses, but only code can award points.
 <br>`TypeScript` `Node.js` `Claude` `SQLite` `GitHub Actions`
 
 ### [Intake Desk](https://github.com/PaulAduGyamfi/intake-desk) · in active development
-A demo that helps customs brokers catch missing details in import papers before they go to the FDA. I
-called two brokers before writing any rules. Today it reads a shipment's papers into a fixed form.
-Next come six plain-code checks and a follow-up email that a person approves. Made-up papers only.
+I called two customs brokers, and one agreed to look at a working demo. I'm building it around details
+missing from import papers, which the FDA lists among its most common filing errors. So far it reads a
+made-up invoice and bill of lading into a fixed form. Next I'll add six checks and an email asking the
+customer for what's missing, which a person approves before it goes out.
 <br>`Python` `FastAPI` `Pydantic` `llmkit`
 
 ### [Northstar](https://github.com/PaulAduGyamfi/northstar) · in active development
@@ -60,8 +61,8 @@ a hackathon. It reads your bank statement, looks up every merchant and roasts yo
 **Mastercard** · Software Engineer I–II
 - Led development of a full-stack platform for scheduling recurring reports
 - Fixed a critical production slowdown, improving performance by about 99%
-- Built a migration tool that cut SQL Server-to-Impala migration effort by about 75%
-- Mentored new engineers and served as primary on-call
+- Built a migration tool that cut SQL Server-to-Impala migration time by about 80%
+- Mentored new engineers and served in the on-call rotation
 
 **Earlier internships:** Mastercard · Inguo.io · Stony Brook University
 
