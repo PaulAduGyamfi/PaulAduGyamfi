@@ -30,6 +30,12 @@ run since October 2026. An early count showed 44 people had posted, with about 4
 Claude reads messy guesses, but only code can award points.
 <br>`TypeScript` `Node.js` `Claude` `SQLite` `GitHub Actions`
 
+### [Intake Desk](https://github.com/PaulAduGyamfi/intake-desk) · in active development
+A demo that helps customs brokers catch missing details in import papers before they go to the FDA. I
+called two brokers before writing any rules. Today it reads a shipment's papers into a fixed form.
+Next come six plain-code checks and a follow-up email that a person approves. Made-up papers only.
+<br>`Python` `FastAPI` `Pydantic` `llmkit`
+
 ### [Northstar](https://github.com/PaulAduGyamfi/northstar) · in active development
 A job search workspace that finds openings, tailors resumes and tracks applications. Approval rules
 control what gets sent, and AI evals are replayed in CI.
